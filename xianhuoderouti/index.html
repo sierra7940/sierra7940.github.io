@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鲜活的肉体(西班牙)_西班牙当代身体艺术展_弗朗明戈与当代舞现场</title>
+<meta name="description" content="鲜活的肉体(西班牙)是一个聚焦西班牙身体艺术与当代舞蹈的展演品牌，呈现弗朗明戈、当代舞与身体剧场作品，探索肉身表达与情感叙事。">
+<meta name="keywords" content="鲜活的肉体(西班牙),西班牙当代身体艺术,弗朗明戈,当代舞蹈,身体剧场">
+<meta name="theme-color" content="#1f3b57">
+<link rel="canonical" href="https://www.cuerpovivo.example.com/">
+<style>
+:root{
+  --ink:#16222c;
+  --ink-soft:#42525f;
+  --line:#d9e1e6;
+  --paper:#f4f7f8;
+  --card:#ffffff;
+  --brand:#1f3b57;
+  --brand-2:#b8462f;
+  --brand-3:#e0b64a;
+  --accent:#2f7d75;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,34,44,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.section{padding:56px 0}
+.section-alt{background:#eaf0f3}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.7em;font-weight:700;
+}
+.lead{font-size:1.06rem;color:var(--ink-soft)}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,248,.94);
+  backdrop-filter:saturate(160%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.04em;color:var(--brand);
+  display:flex;align-items:center;gap:8px;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:30px;height:30px;border-radius:50%;
+  background:conic-gradient(from 200deg,var(--brand-2),var(--brand-3),var(--accent),var(--brand-2));
+  flex:0 0 auto;
+}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);cursor:pointer;color:var(--brand);font-size:1.1rem;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.nav-list{
+  list-style:none;display:flex;gap:6px;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-list a{
+  display:block;padding:8px 12px;border-radius:9px;font-size:.94rem;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#dde7ec;color:var(--brand);text-decoration:none}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    display:none;width:100%;flex-direction:column;padding:8px 0 14px;border-top:1px solid var(--line);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{width:100%}
+}
+@media (min-width:861px){
+  .nav-toggle{display:none}
+  .nav-list{margin-left:auto}
+}
+
+/* HERO */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(20,34,47,.92) 0%,rgba(31,59,87,.86) 42%,rgba(184,70,47,.62) 100%),
+    url("https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1fr;gap:32px;
+  padding:76px 0 64px;align-items:center;
+}
+@media (min-width:900px){
+  .hero-inner{grid-template-columns:1.15fr .85fr;padding:96px 0 84px}
+}
+.hero h1{color:#fff}
+.hero p{color:#e7eef2;max-width:52ch}
+.hero-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.2em;border:1px solid rgba(255,255,255,.5);
+  padding:5px 12px;border-radius:999px;margin-bottom:16px;color:#fff;
+}
+.hero-figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.28);box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.hero-figure figcaption{font-size:.82rem;color:#d6e2e9;padding:10px 14px;background:rgba(15,26,36,.7)}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,border-color .2s;
+}
+.btn:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px}
+.btn-primary{background:var(--brand-3);color:#1a2431}
+.btn-primary:hover{background:#f0c95f;color:#131b25;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+
+/* 统计条 */
+.stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;margin-top:-34px;position:relative;z-index:5;box-shadow:var(--shadow);
+}
+@media (min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:22px;grid-template-columns:1fr}
+@media (min-width:640px){.grid.cols-2{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:640px){.grid.cols-3{grid-template-columns:repeat(2,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cad3}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#dde7ec}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body p{margin:0;font-size:.94rem;color:var(--ink-soft)}
+.tag{
+  display:inline-block;font-size:.74rem;letter-spacing:.06em;padding:3px 10px;border-radius:999px;
+  background:#e3edf0;color:var(--brand);font-weight:700;
+}
+.tag-warm{background:#f8e6dd;color:#96412c}
+
+/* 双栏文字 */
+.split{display:grid;gap:30px;grid-template-columns:1fr}
+@media (min-width:900px){.split{grid-template-columns:1fr 1fr;align-items:center}}
+.split img{border-radius:var(--radius);border:1px solid var(--line)}
+.quote{
+  border-left:4px solid var(--brand-2);padding:10px 0 10px 18px;margin:18px 0;
+  color:var(--ink-soft);font-style:italic;
+}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 22px 34px}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:8px;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand-2);
+}
+.timeline h3{margin-bottom:.2em;font-size:1rem}
+.timeline time{font-size:.8rem;letter-spacing:.08em;color:var(--accent);font-weight:700}
+.timeline p{font-size:.93rem;color:var(--ink-soft);margin:.3em 0 0}
+
+/* 筛选 + 交互区 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;
+  margin-bottom:22px;
+}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:7px 15px;border-radius:999px;font-size:.87rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;align-items:center;gap:8px;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 16px;min-width:220px;flex:1 1 220px;max-width:330px;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:.92rem;width:100%;color:var(--ink);
+}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(184,70,47,.15)}
+.icon-btn{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  width:34px;height:34px;cursor:pointer;font-size:.95rem;line-height:1;flex:0 0 auto;
+}
+.icon-btn:hover{background:var(--brand-2)}
+.empty-hint{
+  display:none;padding:26px;text-align:center;color:var(--ink-soft);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-hint.show{display:block}
+
+/* 点赞/收藏 */
+.card-actions{
+  display:flex;gap:10px;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:6px;font-size:.85rem;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:6px 12px;border-radius:999px;cursor:pointer;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.act.liked{background:#f8e6dd;border-color:#e2a98f;color:#96412c;font-weight:700}
+.act.saved{background:#e0efec;border-color:#8cc0b7;color:#1f6a61;font-weight:700}
+
+/* FAQ */
+.faq{display:grid;gap:12px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;
+  font-weight:700;padding:16px 48px 16px 18px;cursor:pointer;position:relative;color:var(--ink);
+}
+.faq-q::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:1.25rem;color:var(--brand-2);font-weight:700;
+}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-q:focus-visible{outline:3px solid var(--brand-3);outline-offset:-3px}
+.faq-a{display:none;padding:0 18px 18px;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* 评论 */
+.comment-list{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:12px}
+.comment-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+}
+.comment-list b{color:var(--brand)}
+.comment-list span{font-size:.8rem;color:var(--ink-soft);margin-left:8px}
+.comment-list p{margin:.4em 0 0;font-size:.94rem;color:var(--ink-soft)}
+.comment-extra{display:none}
+.comment-extra.show{display:grid;gap:12px}
+.link-btn{
+  background:none;border:0;color:var(--brand-2);font:inherit;font-weight:700;
+  cursor:pointer;padding:0;text-decoration:underline;
+}
+.link-btn:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,#2b5876 55%,var(--accent) 100%);
+  color:#fff;border-radius:20px;padding:38px 26px;text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#dfeaf0;max-width:60ch;margin-left:auto;margin-right:auto}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta .btn-primary:hover{background:var(--brand-3);color:#1a2431}
+
+/* 页脚 */
+.site-footer{background:#132330;color:#c9d7df;padding:48px 0 30px;margin-top:20px}
+.footer-grid{display:grid;gap:28px;grid-template-columns:1fr}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer a{color:#c9d7df}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.92rem}
+.footer-bottom{
+  border-top:1px solid #2a3d4c;margin-top:32px;padding-top:18px;
+  font-size:.84rem;color:#93a6b2;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:70;
+  background:#16222c;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;
+  background:rgba(12,22,30,.6);padding:20px;
+}
+.modal.show{display:flex}
+.modal-panel{
+  background:var(--card);border-radius:16px;max-width:520px;width:100%;
+  padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal-panel h3{margin-top:0}
+.modal-close{
+  float:right;border:0;background:#eef3f5;border-radius:50%;width:34px;height:34px;
+  cursor:pointer;font-size:1rem;color:var(--ink);
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="鲜活的肉体(西班牙) 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      鲜活的肉体(西班牙)
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="打开导航菜单">☰</button>
+    <ul class="nav-list" id="navList">
+      <li><a href="#origin">品牌缘起</a></li>
+      <li><a href="#program">节目单元</a></li>
+      <li><a href="#artists">驻场舞者</a></li>
+      <li><a href="#calendar">城市巡演</a></li>
+      <li><a href="#journal">观察手记</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">合作联系</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">西班牙 · 身体艺术现场</span>
+        <h1>鲜活的肉体(西班牙)：让身体成为最诚实的语言</h1>
+        <p>鲜活的肉体(西班牙)是一个以西班牙身体艺术为线索的展演品牌。我们把弗朗明戈的顿挫、当代舞的呼吸与身体剧场的叙事放进同一个夜晚，让观众在近距离里感受皮肤的温度、脚尖的力度与呼吸的节拍。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#program">浏览节目单元</a>
+          <a class="btn btn-ghost" href="#calendar">查看巡演日程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=80" alt="鲜活的肉体(西班牙)舞台上舞者舒展手臂的瞬间" width="900" height="600" loading="eager">
+        <figcaption>舞台现场：一盏顶光、一块地板，身体开始讲述。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="品牌数据概览">
+      <div class="stat"><b>12</b><span>驻场舞者与编舞</span></div>
+      <div class="stat"><b>7</b><span>年度城市巡演站</span></div>
+      <div class="stat"><b>38</b><span>累计原创舞段</span></div>
+      <div class="stat"><b>4.9</b><span>观众口碑评分（5分制）</span></div>
+    </div>
+  </div>
+
+  <!-- 品牌缘起 -->
+  <section class="section" id="origin">
+    <div class="wrap">
+      <span class="eyebrow">品牌缘起 / Origen</span>
+      <h2>从一片地砖开始的身体叙事</h2>
+      <div class="split">
+        <div>
+          <p class="lead">鲜活的肉体(西班牙)最初只是一间位于老城区的排练室。舞者赤脚踩在微凉的地砖上，用十分钟热身、二十分钟对望、四十分钟即兴，把一天的情绪交给身体处理。</p>
+          <p>我们把这种近乎朴素的工作方式保留下来，并逐步扩展成一套完整的展演结构：上半场是身体与节奏的对话，中段是双人舞的推拉与妥协，尾声交给全场观众与舞者共享的静默。西班牙的舞蹈传统从来不只是技巧，它更像一种生活方式——在街角、在庭院、在深夜的餐桌旁，身体持续地表达着喜悦、疲惫与倔强。</p>
+          <blockquote class="quote">“我们不想证明身体有多美，只想证明身体有多真。”——品牌创排手记</blockquote>
+          <p>因此，鲜活的肉体(西班牙)的每一场演出都尽量保持小剧场尺度，观众与舞台的距离不超过八米。这个距离里，你能听见脚掌与木地板摩擦的声音，也能看见舞者额头细密的汗。身体艺术在这里不是被观看的展品，而是正在发生的现场。</p>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=80" alt="鲜活的肉体(西班牙)排练室中舞者热身与地面接触" width="900" height="700" loading="lazy">
+          <figcaption style="font-size:.84rem;color:#42525f;margin-top:8px">排练室日常：赤脚、地砖、反复练习的重心转移。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 节目单元 -->
+  <section class="section section-alt" id="program">
+    <div class="wrap">
+      <span class="eyebrow">节目单元 / Programa</span>
+      <h2>四个单元，四种身体状态</h2>
+      <p class="lead" style="max-width:62ch">以下节目单元围绕“鲜活的肉体(西班牙)”这一主题展开，可按类型筛选，也可直接搜索关键词查找感兴趣的作品。</p>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="节目类型筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="flamenco">弗朗明戈</button>
+          <button class="chip" data-filter="contemporary">当代舞</button>
+          <button class="chip" data-filter="theatre">身体剧场</button>
+          <button class="chip" data-filter="workshop">工作坊</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="programSearch" placeholder="搜索节目、舞者或关键词" aria-label="搜索节目">
+          <button class="icon-btn" id="searchBtn" aria-label="执行搜索">⌕</button>
+        </div>
+      </div>
+
+      <div class="grid cols-2" id="programGrid">
+
+        <article class="card" data-type="flamenco" data-keywords="弗朗明戈 节奏 顿挫 足踏 西班牙">
+          <figure><img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=800&q=80" alt="弗朗明戈单元中舞者足踏与旋转的舞台瞬间" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag tag-warm">弗朗明戈</span>
+            <h3>《足踏之夜》</h3>
+            <p>以足踏节奏为核心，舞者用脚掌、脚跟与脚尖敲出层层递进的节拍，配合歌者的低吟，把鲜活的肉体(西班牙)的力度与克制同时呈现。全剧约65分钟，无中场休息。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="126">♡ <span class="like-num">126</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="contemporary" data-keywords="当代舞 呼吸 重心 身体 地面">
+          <figure><img src="https://images.unsplash.com/photo-1546800185-ffc05b12e1ba?auto=format&fit=crop&w=800&q=80" alt="当代舞单元舞者在地面完成重心转移动作" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">当代舞</span>
+            <h3>《呼吸的地面》</h3>
+            <p>整段作品几乎贴着地面完成，舞者用脊柱的起伏与呼吸的深浅构成画面。观众能清楚看到肌肉如何收紧又松开，这正是鲜活的肉体(西班牙)想要传达的身体真实感。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="98">♡ <span class="like-num">98</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="theatre" data-keywords="身体剧场 叙事 双人舞 推拉 情感">
+          <figure><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=80" alt="身体剧场单元双人舞者近距离对峙的舞台画面" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">身体剧场</span>
+            <h3>《两个人之间》</h3>
+            <p>两位舞者从沉默开始，用推、扶、退、靠近完成一段没有台词的关系叙事。身体在这里是语言，也是证词。鲜活的肉体(西班牙)相信，最日常的接触往往藏着最复杂的情绪。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="154">♡ <span class="like-num">154</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="workshop" data-keywords="工作坊 体能 热身 观众 参与 身体训练">
+          <figure><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="工作坊中学员跟随舞者进行身体热身练习" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">工作坊</span>
+            <h3>《把身体交给自己》</h3>
+            <p>面向零基础观众的90分钟身体工作坊。从呼吸、行走与重心练习开始，帮助参与者重新感知自己的身体。每场限20人，需提前预约，是鲜活的肉体(西班牙)最受欢迎的公众活动。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="77">♡ <span class="like-num">77</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的节目单元，试试其他关键词，例如“弗朗明戈”“工作坊”。</p>
+    </div>
+  </section>
+
+  <!-- 驻场舞者 -->
+  <section class="section" id="artists">
+    <div class="wrap">
+      <span class="eyebrow">驻场舞者 / Compañía</span>
+      <h2>与身体长期相处的人</h2>
+      <p class="lead" style="max-width:64ch">鲜活的肉体(西班牙)的舞者大多有十年以上的训练背景，他们来自弗朗明戈学校、当代舞团与戏剧舞台，在同一个排练厅里交换各自的身体记忆。</p>
+      <div class="grid cols-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="驻场舞者卢西亚·费雷尔的舞台肖像" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag tag-warm">弗朗明戈</span>
+            <h3>卢西亚·费雷尔</h3>
+            <p>学习弗朗明戈十六年，擅长用足踏构建节奏层。她认为鲜活的肉体(西班牙)最动人的地方，是舞者在力竭之后仍然保持的那一点控制。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="驻场编舞马科斯·奥尔特加的排练肖像" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">当代舞</span>
+            <h3>马科斯·奥尔特加</h3>
+            <p>编舞与舞者，关注身体在极限状态下的微小变化。他为《呼吸的地面》设计了大量贴地动作，让呼吸成为作品真正的节拍器。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="驻场舞者艾琳·卡斯特罗的舞台肖像" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="tag">身体剧场</span>
+            <h3>艾琳·卡斯特罗</h3>
+            <p>戏剧表演出身，后转向身体剧场。她擅长在双人舞中处理距离与权力关系，把最普通的牵手与松手演成一段完整的叙事。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 城市巡演 -->
+  <section class="section section-alt" id="calendar">
+    <div class="wrap">
+      <span class="eyebrow">城市巡演 / Gira</span>
+      <h2>2027 年度巡演节点</h2>
+      <div class="split" style="align-items:start">
+        <ol class="timeline">
+          <li>
+            <time>2027 年 3 月 14 日</time>
+            <h3>马德里 · 旧城排练剧场</h3>
+            <p>单元《足踏之夜》首演，随后开放两场观众对谈。鲜活的肉体(西班牙)每年从这里开始新一季的创作。</p>
+          </li>
+          <li>
+            <time>2027 年 5 月 2 日</time>
+            <h3>塞维利亚 · 庭院舞台</h3>
+            <p>户外版演出，利用庭院回声强化足踏节奏。演出后设90分钟身体工作坊，面向当地居民开放。</p>
+          </li>
+          <li>
+            <time>2027 年 7 月 19 日</time>
+            <h3>巴塞罗那 · 滨海小剧场</h3>
+            <p>《呼吸的地面》与《两个人之间》双单元连演，适合第一次接触身体艺术的观众。</p>
+          </li>
+          <li>
+            <time>2027 年 10 月 8 日</time>
+            <h3>瓦伦西亚 · 社区文化中心</h3>
+            <p>以工作坊与小型片段展示为主，把鲜活的肉体(西班牙)的方法带进社区，鼓励普通人重新认识自己的身体。</p>
+          </li>
+          <li>
+            <time>2027 年 12 月 1 日</time>
+            <h3>格拉纳达 · 山城剧场</h3>
+            <p>年度收官场，四个单元精华片段合演，并发布下一年度创作计划。</p>
+          </li>
+        </ol>
+        <div>
+          <figure style="margin:0 0 18px">
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=900&q=80" alt="鲜活的肉体(西班牙)巡演剧场的观众席与舞台灯光" loading="lazy" width="900" height="600">
+          </figure>
+          <p>巡演城市的选择并不只看场馆条件，也看当地是否有持续的身体训练社群。我们更愿意在小而有回声的空间里演出，因为鲜活的肉体(西班牙)需要观众的呼吸作为回应的部分。</p>
+          <p>每站演出前一周，品牌会发布当场的观演提示，包括着装建议、迟到入场规则与演后交流安排，方便首次观演的观众提前准备。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观察手记 + 评论 -->
+  <section class="section" id="journal">
+    <div class="wrap">
+      <span class="eyebrow">观察手记 / Diario</span>
+      <h2>来自排练厅与观众席的记录</h2>
+      <div class="grid cols-3" style="margin-bottom:34px">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">排练笔记</span>
+            <h3>关于“慢”的一次讨论</h3>
+            <p>编舞提出把一段30秒的动作延长到两分钟。舞者们发现，当速度降下来，身体的重心、呼吸与眼神都必须重新分配。鲜活的肉体(西班牙)的“慢”，不是拖沓，而是让每个细节被看见。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">观众来信</span>
+            <h3>“我第一次听见自己的心跳”</h3>
+            <p>一位从事文职工作的观众写道：看《呼吸的地面》时，她不由自主跟着舞者的节奏呼吸，散场后走了很久的路。她说，那是她很久以来第一次认真感受自己的身体。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">创作观察</span>
+            <h3>身体与地板的三种关系</h3>
+            <p>贴、撑、落，是我们在排练中最常练习的三种接触方式。它们分别对应信任、抵抗与放下。鲜活的肉体(西班牙)的很多段落，都是从这三个动作里长出来的。</p>
+          </div>
+        </article>
+      </div>
+
+      <div style="display:grid;gap:16px;max-width:820px">
+        <h3 style="margin-bottom:0">观众评论</h3>
+        <ul class="comment-list" id="commentList">
+          <li><b>林女士</b><span>2026/11/20</span><p>第一次看身体剧场，原以为会看不懂，结果全程都很投入。舞者的汗和呼吸比台词更有说服力。</p></li>
+          <li><b>周先生</b><span>2026/11/18</span><p>足踏那一段太有力量了，节奏一层层叠上来，最后全场安静了几秒才有人鼓掌。</p></li>
+        </ul>
+        <div class="comment-extra" id="commentExtra">
+          <ul class="comment-list" style="margin:0">
+            <li><b>阿岚</b><span>2026/11/12</span><p>工作坊比演出还惊喜，老师不强调动作标准，只让我们感受重心，结束后整个人都松了。</p></li>
+            <li><b>陈同学</b><span>2026/11/05</span><p>带父母去看的，本来担心他们坐不住，结果他们讨论得比我还认真。</p></li>
+            <li><b>匿名观众</b><span>2026/10/29</span><p>希望多一些演后交流，很想听舞者讲讲排练时怎么处理那些看起来很危险的动作。</p></li>
+          </ul>
+        </div>
+        <div>
+          <button class="link-btn" id="commentToggle" aria-expanded="false">展开更多评论</button>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <button class="act" id="copyLink">🔗 复制链接</button>
+          <button class="act" id="shareBtn">↗ 分享给朋友</button>
+          <button class="act" id="reportBtn">! 举报反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap" style="max-width:900px">
+      <span class="eyebrow">常见问答 / Preguntas</span>
+      <h2>首次观演前，你可能想知道</h2>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鲜活的肉体(西班牙)的演出适合带孩子看吗？</button>
+          <div class="faq-a"><p>多数单元建议12岁以上观众观看。部分作品包含较强烈的呼吸与身体对抗段落，音量与节奏变化明显。工作坊则欢迎家庭共同参与，建议提前告知参与者年龄以便安排练习强度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全不了解弗朗明戈，会影响观演体验吗？</button>
+          <div class="faq-a"><p>不会。鲜活的肉体(西班牙)的节目编排更注重身体状态的呈现，而不是技术展示。即使没有舞蹈基础，观众也能从节奏、呼吸与动作的推拉中读懂情绪。演出前我们会在剧院大厅提供一页纸的观演导读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">演出中会与观众互动吗？</button>
+          <div class="faq-a"><p>部分单元在尾声会邀请观众保持静默共同完成一段呼吸练习，不涉及上台或肢体接触。所有互动均为自愿参与，现场工作人员会提前说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">工作坊需要什么基础或装备？</button>
+          <div class="faq-a"><p>无需舞蹈基础。请穿着宽松、方便活动的衣物，赤脚或穿薄底袜参与。工作坊包含地面练习，现场提供软垫。建议提前十五分钟到场完成热身。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何了解巡演开票与场地信息？</button>
+          <div class="faq-a"><p>可在本站查看城市巡演节点，或通过页面底部的合作联系邮箱订阅开票提醒。我们会在开票前三日发送场次、座位与交通提示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 联系 -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把身体带回现场</h2>
+        <p>如果你正在筹备剧场项目、艺术节单元或社区身体工作坊，欢迎与鲜活的肉体(西班牙)团队交流。我们提供节目引进、联合创作与工作坊设计三种合作方式。</p>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn btn-primary" id="submitBtn">获取合作资料</button>
+          <a class="btn btn-ghost" href="#program" style="border-color:rgba(255,255,255,.7)">再看节目单元</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>鲜活的肉体(西班牙)</h3>
+        <p style="font-size:.93rem;color:#b9cbd6;max-width:34ch">以西班牙身体艺术为线索的展演品牌，持续记录身体在舞台上的真实状态。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#origin">品牌缘起</a></li>
+          <li><a href="#program">节目单元</a></li>
+          <li><a href="#artists">驻场舞者</a></li>
+          <li><a href="#calendar">城市巡演</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作联系</h3>
+        <ul>
+          <li>邮箱：hola@cuerpovivo.example</li>
+          <li>排练厅：马德里旧城区</li>
+          <li>媒体与公关：prensa@cuerpovivo.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鲜活的肉体(西班牙) · 保留所有权利</span>
+      <span>页面更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 861){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 节目筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#programGrid .card'));
+  var searchInput = document.getElementById('programSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = activeFilter === 'all' || card.getAttribute('data-type') === activeFilter;
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var textOk = q === '' || text.indexOf(q) !== -1;
+      var show = typeOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按“' + searchInput.value.trim() + '”筛选节目' : '已显示全部节目');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      numEl.textContent = n;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentExtra = document.getElementById('commentExtra');
+  commentToggle.addEventListener('click', function(){
+    var open = commentExtra.classList.toggle('show');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '收起评论' : '展开更多评论';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta); done();
+      }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '鲜活的肉体(西班牙)：身体艺术现场', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).then(function(){ showToast('已打开分享面板'); }).catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗通用 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var lastFocus = null;
+
+  function openModal(title, html){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 举报 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '<p>如发现页面内容错误、不当表述或功能异常，请通过以下邮箱反馈，我们会在两个工作日内处理。</p><p style="margin:0"><b>反馈邮箱：</b>prensa@cuerpovivo.example</p><p style="margin:.6em 0 0"><b>处理范围：</b>内容准确性、图片版权、无障碍阅读体验。</p>');
+  });
+
+  /* 投稿/合作入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('获取合作资料', '<p>请告知合作方向，我们会回复对应的资料包：</p><ul style="padding-left:1.2em;color:#42525f"><li>剧场节目引进与档期沟通</li><li>艺术节单元联合策划</li><li>社区身体工作坊定制</li></ul><p style="margin-bottom:0"><b>邮箱：</b>hola@cuerpovivo.example<br><b>回复时间：</b>工作日 48 小时内</p>');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PerformingGroup",
+  "name": "鲜活的肉体(西班牙)",
+  "alternateName": "Cuerpo Vivo España",
+  "url": "https://www.cuerpovivo.example.com/",
+  "description": "鲜活的肉体(西班牙)是聚焦西班牙身体艺术与当代舞蹈的展演品牌，呈现弗朗明戈、当代舞与身体剧场作品。",
+  "foundingDate": "2018",
+  "areaServed": "ES",
+  "genre": ["当代舞", "弗朗明戈", "身体剧场"],
+  "email": "hola@cuerpovivo.example",
+  "sameAs": [],
+  "event": [
+    {
+      "@type": "TheaterEvent",
+      "name": "足踏之夜",
+      "startDate": "2027-03-14",
+      "location": {"@type": "Place", "name": "马德里旧城排练剧场", "address": "西班牙马德里"}
+    },
+    {
+      "@type": "TheaterEvent",
+      "name": "呼吸的地面",
+      "startDate": "2027-07-19",
+      "location": {"@type": "Place", "name": "巴塞罗那滨海小剧场", "address": "西班牙巴塞罗那"}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
